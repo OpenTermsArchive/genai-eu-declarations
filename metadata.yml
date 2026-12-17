@@ -14,6 +14,7 @@ dataset: http://134.102.58.170/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/genai-eu-declarations
 versions: https://github.com/OpenTermsArchive/genai-eu-versions
 snapshots: https://github.com/OpenTermsArchive/genai-eu-snapshots
+trackingResults: https://github.com/OpenTermsArchive/genai-eu-tracking-results
 languages:
   - en
 jurisdictions:
