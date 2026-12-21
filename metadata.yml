@@ -10,7 +10,7 @@ description: |
  The collection tracks policies of major GenAI providers as they emerge and develop. In so doing, it offers fellow researchers, journalists, and citizens the tools to analyze how GenAI providers regulate the use of their products.
 
  Ultimately, the collection aims to promote greater transparency and accountability of these powerful digital services.
-dataset: https://github.com/OpenTermsArchive/genai-eu-versions/releases
+dataset: http://134.102.58.170/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/genai-eu-declarations
 versions: https://github.com/OpenTermsArchive/genai-eu-versions
 snapshots: https://github.com/OpenTermsArchive/genai-eu-snapshots
